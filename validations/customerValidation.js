@@ -1,6 +1,9 @@
-export const validateCustomer = ({ full_name, email, phone }) => {
+export const validateCustomer = (data) => {
+  const { full_name, email, phone } = data;
+
   if (!full_name || !email || !phone) {
-    return "All fields are required";
+    return "Full name, email and phone are required";
   }
+
   return null;
 };
